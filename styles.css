@@ -16,8 +16,8 @@
 #image {
   display: block;
   max-width: 100%;
-  width: 400px;
-  height: auto;
+  width: 50%;
+  height: 50%;
   margin: 0 auto;
 }
 
